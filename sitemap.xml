@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="https://lilliperret-eng.github.io/site-gdossl/sitemap.xsl"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+<url>
+<loc>https://lilliperret-eng.github.io/site-gdossl/</loc>
+</url>
+<url>
+<loc>https://lilliperret-eng.github.io/site-gdossl/devenir-benevole/</loc>
+<lastmod>2026-11-11T19:33:52+01:00</lastmod>
+</url>
+<url>
+<loc>https://lilliperret-eng.github.io/site-gdossl/faq/</loc>
+<lastmod>2026-12-03T17:16:50+01:00</lastmod>
+</url>
+<url>
+<loc>https://lilliperret-eng.github.io/site-gdossl/je-viens-grimper/</loc>
+<lastmod>2026-11-11T19:58:25+01:00</lastmod>
+</url>
+<url>
+<loc>https://lilliperret-eng.github.io/site-gdossl/levenement/</loc>
+<lastmod>2026-11-11T19:37:09+01:00</lastmod>
+</url>
+</urlset>
